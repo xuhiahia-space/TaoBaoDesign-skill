@@ -1,0 +1,4 @@
+interface:
+  display_name: "Taobao Menswear Designer"
+  short_description: "Build complete 1440px Taobao menswear detail pages"
+  default_prompt: "Use $taobao-menswear-designer to turn these menswear product images into a complete Taobao detail-page PNG set."
